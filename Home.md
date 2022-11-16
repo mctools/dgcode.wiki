@@ -1,0 +1,4 @@
+Welcome to the software of the ESS Detector Group and collaborators.
+
+Please make sure to read https://confluence.esss.lu.se/display/DGCODE/CodingFramework
+before proceeding to use or develop the software.
