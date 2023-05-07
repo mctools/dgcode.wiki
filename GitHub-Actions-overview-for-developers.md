@@ -94,6 +94,7 @@ open the log of this step to find the ssh connection string or link to the web s
 ```
 . $GITHUB_WORKSPACE/dgdepfixerInstall/setup.sh
 cd $GITHUB_WORKSPACE/projects
+export DGDEP_IGNOREBADSHEBANG=1
 . bootstrap.sh
 ```
 
